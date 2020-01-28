@@ -236,8 +236,4 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+| All | Panu Mölsä | 1 h| 

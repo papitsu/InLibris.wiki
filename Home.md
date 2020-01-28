@@ -2,8 +2,5 @@
 |:--------------------------------------: |:----| 
 |**Group Number**|     |                        
 |**Project title** | Library Circulation System   |                       
-|Author 1 name|         |                 
-|Author 2 name|         |                
-|Author 3 name|         |                   
-|Author 4 name|         |                               
-|Evaluation mode |      |                   
+|Author name| Panu Mölsä |                                 
+|Evaluation mode | |                   

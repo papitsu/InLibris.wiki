@@ -229,9 +229,11 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 
 
-:pencil2: *Write here your text*
+:pencil2:
 
-https://developers.exlibrisgroup.com/voyager/apis/RESTfulWebServices/
+There are multiple public APIs for accessing the catalogue of a library (e.g. Finna API of the Finnish National Library (https://www.kiwi.fi/pages/viewpage.action?pageId=53839221) or the Library of Congress API (https://libraryofcongress.github.io/data-exploration/index.html)) but naturally they only allow searching for bibliographical information, while the patron information and services are provided through some other API or service that is not public information. 
+
+A company called Ex Libris is a provider of widely-used library management systems such as Voyager and their product range includes APIs for libraries to use in designing their systems and user interfaces: https://developers.exlibrisgroup.com/voyager/apis/RESTfulWebServices/
 
 Most similar. Can access both patrons and catalogue which is important for me. Named RESTful, but need to check.
 
@@ -239,4 +241,4 @@ Most similar. Can access both patrons and catalogue which is important for me. N
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-| All | Panu Mölsä | 1 h| 
+| All | Panu Mölsä | 8 h| 

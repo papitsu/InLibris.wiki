@@ -180,16 +180,22 @@ In this section you can get a maximum of <strong>1.75 points</strong>
 
 
 
-:pencil2: *Write here your text*
+:pencil2:
 
 My two main client ideas are:
 
-1. Web interface for patrons: searching items, reserving items, renewing loans, updating personal information, paying late fees etc.
-2. A standalone "master" desktop software for the librarian that can be used for all possible library use cases: add new patrons, add new items, update patron or item information, give out items, return items, register late fees (paid in cash), and freely manipulate whatever data you would want to
+1. **Web interface for patrons**
+
+The web interface would be accessible through the library website. Without logging in, a patron could search the catalogue to find interesting records and if the corresponding items are available, and if not, when their due dates are. By logging in, the patron could then make hold requests for the items, view and renew their current loans, update their personal information and pay their late fees. This client would utilize the bibliographic service side of the API 
+
+2. **A standalone "master" desktop software for the librarian** 
+
+This desktop application could be used for all possible library use cases: add new patrons, add new items, update patron or item information, give out items, return items, register late fees (paid in cash), and freely manipulate whatever data there is in the database. This application would mainly rely on the patron services side of the API (performing actions related to circulating the items within the patrons, with the main cataloguing etc. being done using a different, more dedicated client), but would allow access to all sides of the API, in case the librarian needs it.
 
 Some additional client ideas include:
 
 3. A search interface for a computer search station inside the library. Cannot be used for anything else but searching the database for items. Lists the items, gives their statuses, locations, possible due dates etc.
+
 4. A mobile app port of the web interface for patrons. Allows searching for items, reserving items, renewing loans, updating personal information, paying late fees etc. If location info could be used for guiding the patron to the correct location, that would be awesome, but indoor location services of modern smartphones don't seem to be accurate enough yet.
 
 

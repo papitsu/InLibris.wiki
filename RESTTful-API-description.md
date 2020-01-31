@@ -233,9 +233,13 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 There are multiple public APIs for accessing the catalogue of a library (e.g. Finna API of the Finnish National Library (https://www.kiwi.fi/pages/viewpage.action?pageId=53839221) or the Library of Congress API (https://libraryofcongress.github.io/data-exploration/index.html)) but naturally they only allow searching for bibliographical information, while the patron information and services are provided through some other API or service that is not public information. 
 
-A company called Ex Libris is a provider of widely-used library management systems such as Voyager and their product range includes APIs for libraries to use in designing their systems and user interfaces: https://developers.exlibrisgroup.com/voyager/apis/RESTfulWebServices/
+A company called Ex Libris is a provider of widely-used library management systems such as Voyager and their product range includes APIs for libraries to use in designing their systems and user interfaces: https://developers.exlibrisgroup.com/voyager/apis/RESTfulWebServices/ This API can be used e.g. to implement a website user interface or a mobile app for the patrons to manage their loans and debts and information in general.
 
-Most similar. Can access both patrons and catalogue which is important for me. Named RESTful, but need to check.
+The Ex Libris APIs are interesting and relevant in that they can handle both patron services and bibliographic services. On the patron services side, they allow searching for patrons, accessing and editing patron information, viewing and modifying their circulation actions etc. On the bibliographic services side, it is possible to search for bibliographic records and their matching items, view and edit their statuses and holdings, create and edit hold, recall and callslip requests for certain patrons for certain records etc.
+
+The APIs are described by Ex Libris as RESTful and that actually seems to be true. There is a bunch of different resources from "basic items" to more complex ones such as "patron requests by title" and they all have their unique URIs; the resources can be accessed and modified with HTTP methods GET, POST, PUT and DELETE; and most importantly, they seem to use hypermedia (as far as I understand hypermedia, not 100% sure about that yet). If you search a patron, in the returned XML file there are links to that patron's Patron Information and Circulation Actions, from where there are links to his current loans and holdings etc. And the same thing is also true on the bibliographic side: if you search a bibliographic record, there are links to its items and to making a hold request etc.
+
+
 
 
 ## Resources allocation

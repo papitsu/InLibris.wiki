@@ -182,11 +182,15 @@ In this section you can get a maximum of <strong>1.75 points</strong>
 
 :pencil2: *Write here your text*
 
-Client ideas:
-* Web interface for patrons: searching items, reserving items, renewing loans, updating personal information, paying late fees etc.
-* A standalone "master" desktop software for the librarian that can be used for all possible library use cases: add new patrons, add new items, update patron or item information, give out items, return items, register late fees (paid in cash), and freely manipulate whatever data you would want to
-* A search interface for a computer search station inside the library. Cannot be used for anything else but searching the database for items. Lists the items, gives their statuses, locations, possible due dates etc.
-* A mobile app port of the web interface for patrons. Allows searching for items, reserving items, renewing loans, updating personal information, paying late fees etc. If location info could be used for guiding the patron to the correct location, that would be awesome.
+My two main client ideas are:
+
+1. Web interface for patrons: searching items, reserving items, renewing loans, updating personal information, paying late fees etc.
+2. A standalone "master" desktop software for the librarian that can be used for all possible library use cases: add new patrons, add new items, update patron or item information, give out items, return items, register late fees (paid in cash), and freely manipulate whatever data you would want to
+
+Some additional client ideas include:
+
+3. A search interface for a computer search station inside the library. Cannot be used for anything else but searching the database for items. Lists the items, gives their statuses, locations, possible due dates etc.
+4. A mobile app port of the web interface for patrons. Allows searching for items, reserving items, renewing loans, updating personal information, paying late fees etc. If location info could be used for guiding the patron to the correct location, that would be awesome, but indoor location services of modern smartphones don't seem to be accurate enough yet.
 
 
 

@@ -91,7 +91,14 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 
 ---
 
-:pencil2: *Write here your description*
+:pencil2:
+
+The library circulation system API (a catchier name is still needed) offers multiple functionalities to access and manipulate a library database consisting of the library catalogue and the library patrons. A bibliographic record is created for all titles in the library catalogue, and under each record there can be multiple items (copies) of the title. A non-authenticated user can only use the API to search for records and see their status. An authenticated user (a patron) can create hold requests on items that are already loaned out so the patron having the item can no longer renew it. An authorised user (a librarian) can loan out books for the patrons, and also search the database for patrons and modify their statuses and informations and manipulate their records etc.
+
+In theory, the API consist of two sides that work in close connection with each other. Bibliographic services are responsible for handling searching the catalogue as well as cataloguing (creating new bibliographic records and items connected to them) while patron services handles the creation of loans and hold requests etc. as well as managing all the patron information.
+
+Using this API you can basically run a small library, be it an elementary school library or a home library. You can implement a search client that can be used by patrons and using the API you can manage to whom the items are loaned out and how long they have been loaned out and when they should be returned.
+
 
 ## Main concepts and relations
 ---
@@ -139,7 +146,15 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 
 
-:pencil2: *Write here your text and draw the diagram*
+:pencil2:
+
+Main concepts in the API are bibliographic records and patrons. The records contain all the information of a certain title (book, movie, CD, video game etc.). A record may contain 0 or more items (physical copies of the record).
+
+A patron is a normal user of the library. A patron may have 0 or more loans, which is a concept where the physical possession of the item is transferred to the patron. A loan includes information such as the loan date, due date, is renewing possible and how many times the item has been renewed.
+
+If all the items of a certain record are on loan, a patron can create a hold request, which means that all the patrons that have an item of the record on loan are unable to renew them, and when an item is returned to the library, it is put on hold for the patron to come and pick up from the library. Once the item has been returned to the library, the hold request is considered fulfilled and the other patrons that have an item of the same record on loan can again renew the items.
+
+Each patron has some basic information, their list of current loans, a loan history, a list of current hold requests and a list of late fees and their debt total. If the debt is over a certain threshold, the user is put on suspension and they cannot borrow more items or renew their current loans. 
 
 
 
@@ -186,7 +201,7 @@ My two main client ideas are:
 
 1. **Web interface for patrons**
 
-The web interface would be accessible through the library website. Without logging in, a patron could search the catalogue to find interesting records and if the corresponding items are available, and if not, when their due dates are. By logging in, the patron could then make hold requests for the items, view and renew their current loans, update their personal information and pay their late fees. This client would utilize the bibliographic service side of the API 
+The web interface would be accessible through the library website. Without logging in, a patron could search the catalogue to find interesting records and if the corresponding items are available, and if not, when their due dates are. By logging in, the patron could then make hold requests for the items, view and renew their current loans, update their personal information and pay their late fees. Before logging in, this client would only utilise the bibliographic service side of the API – searching for records and their items. After logging in, however, the patron services would also be required – viewing and creating hold requests etc.
 
 2. **A standalone "master" desktop software for the librarian** 
 

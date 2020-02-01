@@ -154,8 +154,11 @@ A patron is a normal user of the library. A patron may have 0 or more loans, whi
 
 If all the items of a certain record are on loan, a patron can create a hold request, which means that all the patrons that have an item of the record on loan are unable to renew them, and when an item is returned to the library, it is put on hold for the patron to come and pick up from the library. Once the item has been returned to the library, the hold request is considered fulfilled and the other patrons that have an item of the same record on loan can again renew the items.
 
-Each patron has some basic information, their list of current loans, a loan history, a list of current hold requests and a list of late fees and their debt total. If the debt is over a certain threshold, the user is put on suspension and they cannot borrow more items or renew their current loans. 
+Each patron has some basic information, their list of current loans, a loan history, a list of current hold requests and a list of late fees and their debt total. If the debt is over a certain threshold, the user is put on suspension and they cannot borrow more items or renew their current loans.
 
+The diagram below explains the relationships between Patrons, Bibliographic records, Items, Loans and Hold requests:
+
+![](https://imgur.com/MFXCaDZ)
 
 
 ## API uses

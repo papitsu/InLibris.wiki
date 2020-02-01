@@ -156,10 +156,7 @@ If all the items of a certain record are on loan, a patron can create a hold req
 
 Each patron has some basic information, their list of current loans, a loan history, a list of current hold requests and a list of late fees and their debt total. If the debt is over a certain threshold, the user is put on suspension and they cannot borrow more items or renew their current loans.
 
-The diagram below explains the relationships between Patrons, Bibliographic records, Items, Loans and Hold requests:
-
-![](https://imgur.com/MFXCaDZ)
-
+The diagram explains the relationships between Patrons, Bibliographic records, Items, Loans and Hold requests: https://imgur.com/MFXCaDZ
 
 ## API uses
 ---

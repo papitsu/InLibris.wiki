@@ -158,7 +158,8 @@ Each patron has some basic information, their list of current loans, a loan hist
 
 The diagram below explains the relationships between Patrons, Bibliographic records, Items, Loans and Hold requests:
 
-![Untitled Diagram (1)](https://user-images.githubusercontent.com/29980767/73599255-3f4b0900-454a-11ea-898e-2fe3164f8e15.png)
+![Untitled Diagram (2)](https://user-images.githubusercontent.com/29980767/73599299-8a651c00-454a-11ea-91fe-dc6b0f144aef.png)
+
 
 
 

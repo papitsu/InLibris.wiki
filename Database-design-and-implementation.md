@@ -108,6 +108,17 @@ You can get a maximum of <strong>2.75</strong> points after completing this sect
 
 :pencil2: *The table can have the following structure*
 
+After a lengthy design process, I came to the conclusion that it would be wise to slightly simplify the API and the database. I will keep the original DL1 as is with the included diagrams etc. and describe the updated vision here in short.
+
+While having a table of bibliographic records is useful for a real library with multiple copies of the same items, this API will be designed to be used for a personal home library with hardly any duplicate items. For that reason, we can get rid of the bibliographic record object and just combine the necessary information straight into the item object. If there happens to be multiple copies of the same item in the collection, that is only a nuisance if the biobliographic information of the item needs to be updated – then each individual item must be updated instead of the one record. For the intended use-case of the API, that shouldn't be a common issue. 
+
+So now, there would be four objects in the database: Patron, Item, Loan and Hold (request). A Patron can borrow an Item which results in a Loan. If the Item is on Loan already, Patron A can make a Hold on the Item so that Patron B can no longer renew the Loan and must return the Item to the library, and then Patron A is entitled to borrow the Item i.e. make a Loan. See the new diagram below.
+
+In also decided to name this project InLibris API. A book belonging to a home library collection is traditionally marked as "Ex Libris 'Name'" meaning "from the collection of 'Name'". From my very poor understanding of Latin, "In Libris 'Name'" would mean "in the collection of 'Name'". It is a good enough play on words for me and, as a result of a short googling, doesn't seem to be a brand name of anything very important. So I think I'm gonna go with it for now.
+
+
+
+
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|

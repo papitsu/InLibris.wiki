@@ -120,6 +120,8 @@ In also decided to name this project InLibris API. A book belonging to a home li
 
 **Patron**
 
+One real person can have only one library card or Patron entry in the database.
+
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |barcode|String|Only digits, starts with 1 (and certain length)|Barcode of the imaginary library card; basically a numeric user ID|Unique|Primary key|
@@ -128,35 +130,49 @@ In also decided to name this project InLibris API. A book belonging to a home li
 |email|String|Must have format \*\*@\*\*.\*\*||Unique||
 |regdate|Datetime||Registration date|||
 
-
 **Item**
+
+One physical item can have only one Item entry in the database.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |barcode|String|Only digits, starts with 2 (and certain length)|Barcode of the item|Unique|Primary key|
-|title|String|No restrictions|Title of the item||| 
-|author|String|No restrictions|Author of the item, if available|Nullable|| 
-|publisher|String|No restrictions|Publisher or publishing company of the item|Nullable||
+|title|String||Title of the item||| 
+|author|String||Author of the item, if available|Nullable|| 
+|publisher|String||Publisher or publishing company of the item|Nullable||
 |pubyear|String|Only digits, length 4|Year when item was published||| 
-|format|String|No restrictions|Format or type of the item (book, CD, DVD, movie, video game etc.)||| 
+|format|String||Format or type of the item ("book", "CD", "DVD", "video game" etc.)||| 
+|description|String||Freeform description of the item||| 
 |catdate|Datetime||When the item was catalogued|||
 |loantime|Int|Must be positive|How long the item can be borrowed|Default=28||
 |renewals|Int|Must be positive|How many times the item can be renewed|Default=10||
 
 **Loan**
 
+One Patron can have many Loans, one Item can have only one active Loan at a time.
+
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|item_barcode|String|Only digits, starts with 2 (and certain length)|Barcode of the item|Unique|Primary key|
-|title|String|No restrictions|Title of the item||| 
-|author|String|No restrictions|Author of the item, if available|Nullable|| 
-|publisher|String|No restrictions|Publisher or publishing company of the item|Nullable||
-|pubyear|String|Only digits, length 4|Year when item was published||| 
-|format|String|No restrictions|Format or type of the item (book, CD, DVD, movie, video game etc.)||| 
-|catdate|Datetime||When the item was catalogued|||
-|loantime|Int|Must be positive|How long the item can be borrowed|Default=28||
-|renewals|Int|Must be positive|How many times the item can be renewed|Default=10||
+|id|String|Only digits|Automatically generated id for the loan|Unique|Primary key|
+|item_barcode|String|Only digits, starts with 2 (and certain length)|Barcode of the item on loan|Unique|Foreign key (item.barcode)|
+|patron_barcode|String|Only digits, starts with 1 (and certain length)|Barcode of the patron||Foreign key (patron.barcode)|
+|loandate|Datetime||When originally loaned|||
+|renewaldate|Datetime||Date of latest renewal|Nullable, default=Null||
+|duedate|Datetime|Greater than loandate|When must be returned (max(loandate, renewaldate) + item.loantime)||| 
+|renewed|int|non-negative|How many times the item has been renewed|default=0||
+|status|String||Status ("Charged", "Renewed", "Late", "Hold requested")|default="Charged"||
 
+**Hold**
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|String|Only digits|Automatically generated id for the hold|Unique|Primary key|
+|item_barcode|String|Only digits, starts with 2 (and certain length)|Barcode of the holdable item||Foreign key (item.barcode)|
+|patron_barcode|String|Only digits, starts with 1 (and certain length)|Barcode of the patron||Foreign key (patron.barcode)|
+|holddate|Datetime||When hold created|||
+|expirationdate|Datetime||When hold expires|||
+|pickupdate|Datetime||Item has been returned and is "On hold", this is the last date when it has to be picked up|Default=Null, nullable||
+|status|String||Status ("Requested", "On hold")|default="Requested"||
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 

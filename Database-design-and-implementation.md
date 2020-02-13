@@ -148,7 +148,7 @@ One physical item can have only one Item entry in the database.
 |description|String||Freeform description of the item|Nullable|| 
 |catdate|Datetime||When the item was catalogued|||
 |loantime|Int|Must be positive|How long the item can be borrowed|Default=28||
-|renewals|Int|Must be positive|How many times the item can be renewed|Default=10||
+|renewlimit|Int|Must be positive|How many times the item can be renewed|Default=10||
 
 **Loan**
 

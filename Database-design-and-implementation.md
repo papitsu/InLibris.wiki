@@ -139,7 +139,6 @@ One physical item can have only one Item entry in the database.
 |barcode|String|Only digits, starts with 2 (and certain length)|Barcode of the item|Unique|Primary key|
 |title|String||Title of the item||| 
 |author|String||Author of the item, if available|Nullable|| 
-|publisher|String||Publisher or publishing company of the item|Nullable||
 |pubyear|String|Only digits, length 4|Year when item was published||| 
 |format|String||Format or type of the item ("book", "CD", "DVD", "video game" etc.)|Default="book"|| 
 |description|String||Freeform description of the item|Nullable|| 

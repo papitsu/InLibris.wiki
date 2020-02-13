@@ -133,7 +133,7 @@ One real person can have only one library card or Patron entry in the database.
 |lastname|String|Only letters||Nullable||
 |email|String|Must have format \*\*@\*\*.\*\*||Unique||
 |group|String||"Customer" or "Staff"|Default="Customer"||
-|status|String||"Active" or "Expired"|Default="Active"||
+|status|String||"Active", "Suspended" or "Expired"|Default="Active"||
 |regdate|Datetime||Registration date|||
 
 **Item**

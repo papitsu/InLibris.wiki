@@ -116,6 +116,10 @@ So now, there would be four models in the database: Patron, Item, Loan and Hold 
 
 In also decided to name this project InLibris API. A book belonging to a home library collection is traditionally marked as "Ex Libris 'Name'" meaning "from the collection of 'Name'". From my very poor understanding of Latin, "In Libris 'Name'" would mean "in the collection of 'Name'". It is a good enough play on words for me and, as a result of a short googling, doesn't seem to be a brand name of anything very important. So I think I'm gonna go with it for now.
 
+**Diagram:**
+
+![](https://raw.githubusercontent.com/wiki/papitsu/InLibris/uploads/db_diagram1.png)
+
 **Models:**
 
 **Patron**

@@ -141,8 +141,8 @@ One physical item can have only one Item entry in the database.
 |author|String||Author of the item, if available|Nullable|| 
 |publisher|String||Publisher or publishing company of the item|Nullable||
 |pubyear|String|Only digits, length 4|Year when item was published||| 
-|format|String||Format or type of the item ("book", "CD", "DVD", "video game" etc.)||| 
-|description|String||Freeform description of the item||| 
+|format|String||Format or type of the item ("book", "CD", "DVD", "video game" etc.)|Default="book"|| 
+|description|String||Freeform description of the item|Nullable|| 
 |catdate|Datetime||When the item was catalogued|||
 |loantime|Int|Must be positive|How long the item can be borrowed|Default=28||
 |renewals|Int|Must be positive|How many times the item can be renewed|Default=10||

@@ -132,6 +132,8 @@ One real person can have only one library card or Patron entry in the database.
 |firstname|String|Only letters|||| 
 |lastname|String|Only letters||Nullable||
 |email|String|Must have format \*\*@\*\*.\*\*||Unique||
+|group|String||"Customer" or "Staff"|||
+|status|String||"Active" or "Expired"|||
 |regdate|Datetime||Registration date|||
 
 **Item**
@@ -145,7 +147,7 @@ One physical item can have only one Item entry in the database.
 |author|String||Author of the item, if available|Nullable|| 
 |pubyear|String|Only digits, length 4|Year when item was published||| 
 |format|String||Format or type of the item ("book", "CD", "DVD", "video game" etc.)|Default="book"|| 
-|description|String||Freeform description of the item|Nullable|| 
+|description|String||Freeform description of the item|Default=""|| 
 |catdate|Datetime||When the item was catalogued|||
 |loantime|Int|Must be positive|How long the item can be borrowed|Default=28||
 |renewlimit|Int|Must be positive|How many times the item can be renewed|Default=10||

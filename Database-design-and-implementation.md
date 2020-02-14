@@ -128,7 +128,7 @@ One real person can have only one library card or Patron entry in the database.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|String|Only digits|Automatically generated id for the patron|Unique|Primary key|
+|id|Integer||Automatically generated id for the patron|Unique|Primary key|
 |barcode|String|Only digits, starts with 1 (and certain length)|Barcode of the imaginary library card|Unique||
 |firstname|String|Only letters|||| 
 |lastname|String|Only letters||Nullable||
@@ -143,7 +143,7 @@ One physical item can have only one Item entry in the database.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|String|Only digits|Automatically generated id for the item|Unique|Primary key|
+|id|Integer||Automatically generated id for the item|Unique|Primary key|
 |barcode|String|Only digits, starts with 2 (and certain length)|Barcode of the item|Unique||
 |title|String||Title of the item||| 
 |author|String||Author of the item, if available|Nullable|| 
@@ -160,7 +160,7 @@ One Patron can have many Loans, one Item can have only one active Loan at a time
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|String|Only digits|Automatically generated id for the loan|Unique|Primary key|
+|id|Integer||Automatically generated id for the loan|Unique|Primary key|
 |item_barcode|String|Only digits, starts with 2 (and certain length)|Barcode of the item on loan|Unique|Foreign key (item.barcode)|
 |patron_barcode|String|Only digits, starts with 1 (and certain length)|Barcode of the patron||Foreign key (patron.barcode)|
 |loandate|Datetime||When originally loaned|||
@@ -173,7 +173,7 @@ One Patron can have many Loans, one Item can have only one active Loan at a time
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|String|Only digits|Automatically generated id for the hold|Unique|Primary key|
+|id|Integer||Automatically generated id for the hold|Unique|Primary key|
 |item_barcode|String|Only digits, starts with 2 (and certain length)|Barcode of the holdable item||Foreign key (item.barcode)|
 |patron_barcode|String|Only digits, starts with 1 (and certain length)|Barcode of the patron||Foreign key (patron.barcode)|
 |holddate|Datetime||When hold created|||

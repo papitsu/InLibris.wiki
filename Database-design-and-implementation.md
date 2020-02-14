@@ -315,8 +315,4 @@ In this section you can get a maximum of <strong>3.0</strong> points.
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|All|Panu|20h|

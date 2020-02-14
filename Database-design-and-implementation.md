@@ -128,7 +128,8 @@ One real person can have only one library card or Patron entry in the database.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|barcode|String|Only digits, starts with 1 (and certain length)|Barcode of the imaginary library card; basically a numeric user ID|Unique|Primary key|
+|id|String|Only digits|Automatically generated id for the patron|Unique|Primary key|
+|barcode|String|Only digits, starts with 1 (and certain length)|Barcode of the imaginary library card|Unique||
 |firstname|String|Only letters|||| 
 |lastname|String|Only letters||Nullable||
 |email|String|Must have format \*\*@\*\*.\*\*||Unique||
@@ -142,7 +143,8 @@ One physical item can have only one Item entry in the database.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|barcode|String|Only digits, starts with 2 (and certain length)|Barcode of the item|Unique|Primary key|
+|id|String|Only digits|Automatically generated id for the item|Unique|Primary key|
+|barcode|String|Only digits, starts with 2 (and certain length)|Barcode of the item|Unique||
 |title|String||Title of the item||| 
 |author|String||Author of the item, if available|Nullable|| 
 |pubyear|String|Only digits, length 4|Year when item was published||| 

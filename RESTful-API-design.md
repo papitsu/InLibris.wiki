@@ -115,10 +115,18 @@ You can get a maximum of 2.5 points after completing this section.
 
 :pencil2: *This table might serve you as a guide*
 
-|  Resource name       | Resource url | Resource description |
-|:-------------------: |:------------:|:--------------------:|
-|Resource Name 1       |              |                      |
-|Resource Name 2       |              |                      |
+|  Resource name       | Resource url                            | Resource description |
+|:-------------------: |:---------------------------------------:|:--------------------:|
+|Books                 |/api/books/                              |Collection of all the books in the database|
+|Book                  |/api/books/{book_id}/                    |Description of a single book in the database|
+|HoldsOnBook           |/api/books/{book_id}/holds/              |Collection of all the holds on a single book|
+|Patrons               |/api/patrons/                            |Collection of all the patrons in the database|
+|Patron                |/api/patrons/{patron_id}/                |Description of a single patron in the database|
+|LoansByPatron         |/api/patrons/{patron_id}/loans/          |Collection of all the loans by a single patron|
+|Loan                  |/api/patrons/{patron_id}/loans/{loan_id}/|Description of a single loan in the database|
+|HoldsByPatron         |/api/patrons/{patron_id}/holds/          |Collection of all the holds by a single patron|
+|Hold                  |/api/patrons/{patron_id}/holds/{hold_id}/|Description of a single hold in the database|
+
 
 
 :pencil2: *Draw here your state machine diagram*

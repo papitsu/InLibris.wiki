@@ -115,6 +115,10 @@ You can get a maximum of 2.5 points after completing this section.
 
 ### Resource table
 
+Due to unambiguity (conflicts with the "item/collection" IANA Link relations), I had to change the resource name "Item" to "Book". Later, in the implementation phase, I will update the naming in my database as well, but for now, the new names are only represented in this DL3 Design task.
+
+Another problem of unambiguity rises as IANA prefers to use "author" in a rather abstract way, referring to a context's author. As we are dealing with books, the word "author" has quite a specific meaning as a writer of a book. However, as we have no resources titled "Author" and only use the word "Author" as a column name in the "Book" table, I didn't see a big issue using the link relation "author" to refer to the patron from the point-of-view of a loan or a hold.
+
 |  Resource name       | Resource url                            | Resource description |
 |:-------------------: |:---------------------------------------:|:--------------------:|
 |Books                 |/api/books/                              |Collection of all the books in the database|

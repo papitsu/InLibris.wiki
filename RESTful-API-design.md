@@ -113,7 +113,7 @@ You can get a maximum of 2.5 points after completing this section.
 
 ---
 
-:pencil2: *This table might serve you as a guide*
+### Resource table
 
 |  Resource name       | Resource url                            | Resource description |
 |:-------------------: |:---------------------------------------:|:--------------------:|
@@ -129,7 +129,11 @@ You can get a maximum of 2.5 points after completing this section.
 
 
 
-:pencil2: *Draw here your state machine diagram*
+### State machine diagram
+
+<img src="uploads/InLibris_state_diagram.png"></img>
+
+
 
 
 

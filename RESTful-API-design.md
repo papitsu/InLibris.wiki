@@ -124,11 +124,10 @@ Another problem of unambiguity rises as IANA prefers to use "author" in a rather
 |Books                 |/api/books/                              |Collection of all the books in the database|
 |Book                  |/api/books/{book_id}/                    |Description of a single book in the database|
 |HoldsOnBook           |/api/books/{book_id}/holds/              |Collection of all the holds on a single book|
-|LoanOfBook            |/api/books/{book_id}/loan/               |Description of a loan of a single book      |
+|Loan                  |/api/books/{book_id}/loan/               |Description of a single loan in the database|
 |Patrons               |/api/patrons/                            |Collection of all the patrons in the database|
 |Patron                |/api/patrons/{patron_id}/                |Description of a single patron in the database|
 |LoansByPatron         |/api/patrons/{patron_id}/loans/          |Collection of all the loans by a single patron|
-|Loan                  |/api/patrons/{patron_id}/loans/{loan_id}/|Description of a single loan in the database|
 |HoldsByPatron         |/api/patrons/{patron_id}/holds/          |Collection of all the holds by a single patron|
 |Hold                  |/api/patrons/{patron_id}/holds/{hold_id}/|Description of a single hold in the database|
 
@@ -183,11 +182,10 @@ ___
 |Books        |Gets the info for all books in the db|Add a new book in the database|||| 
 |Book         |Gets the information for a single book|||Edit a book|Delete a book from the database|  
 |HoldsOnBook  |Gets the info for all the holds on a book|||||  
-|LoanOfBook   |Get the detailed information for a single loan|||Edit a loan (e.g. renew)|Delete a loan from the database|  
+|Loan         |Get the information for a single loan|||Edit a loan (e.g. renew)|Delete a loan from the database|  
 |Patrons      |Gets the info for all the patrons in the db|Add a new patron in the database|||| 
 |Patron       |Gets the information for a single patron|||Edit a patron|Delete a patron from the database|  
 |LoansByPatron|Get the items and deadlines for all the loans by a patron|Add a loan by a patron||||  
-|Loan         |Get the information for a single loan|||Edit a loan (e.g. renew)|Delete a loan from the database|  
 |HoldsByPatron|Get the info for all the holds by a patron|Add a hold by a patron||||  
 |Hold         |Get the information for a single hold|||Edit a hold (e.g. change expiration date)|Delete a hold from the database|  
 

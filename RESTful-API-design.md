@@ -180,15 +180,16 @@ ___
 
 |             | **GET**|**POST**|**PATCH**|**PUT**|**DELETE**|
 |:-----------:|:------:|:-----:|:-------:|:------:|:--------:|
-|Books        |Gets the titles and authors for all books in the db|Add a new book in the database|||| 
-|Book         |Gets the detailed information for a single book|||Edit a book|Delete a book from the database|  
-|HoldsOnBook  |Gets the patrons and creation dates for all the holds on a book|||||  
-|Patrons      |Gets the basic info for all the patrons in the db|Add a new patron in the database|||| 
-|Patron       |Gets the detailed information for a single patron|||Edit a patron|Delete a patron from the database|  
+|Books        |Gets the info for all books in the db|Add a new book in the database|||| 
+|Book         |Gets the information for a single book|||Edit a book|Delete a book from the database|  
+|HoldsOnBook  |Gets the info for all the holds on a book|||||  
+|LoanOfBook   |Get the detailed information for a single loan|||Edit a loan (e.g. renew)|Delete a loan from the database|  
+|Patrons      |Gets the info for all the patrons in the db|Add a new patron in the database|||| 
+|Patron       |Gets the information for a single patron|||Edit a patron|Delete a patron from the database|  
 |LoansByPatron|Get the items and deadlines for all the loans by a patron|Add a loan by a patron||||  
-|Loan         |Get the detailed information for a single hold|||Edit a loan (e.g. renew)|Delete a loan from the database|  
-|HoldsByPatron|Get the items and creation dates for all the holds by a patron|Add a hold by a patron||||  
-|Hold         |Get the detailed information for a single hold|||Edit a hold (e.g. change expiration date)|Delete a hold from the database|  
+|Loan         |Get the information for a single loan|||Edit a loan (e.g. renew)|Delete a loan from the database|  
+|HoldsByPatron|Get the info for all the holds by a patron|Add a hold by a patron||||  
+|Hold         |Get the information for a single hold|||Edit a hold (e.g. change expiration date)|Delete a hold from the database|  
 
 
 

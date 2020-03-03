@@ -124,6 +124,7 @@ Another problem of unambiguity rises as IANA prefers to use "author" in a rather
 |Books                 |/api/books/                              |Collection of all the books in the database|
 |Book                  |/api/books/{book_id}/                    |Description of a single book in the database|
 |HoldsOnBook           |/api/books/{book_id}/holds/              |Collection of all the holds on a single book|
+|LoanOfBook            |/api/books/{book_id}/loan/               |Description of a loan of a single book      |
 |Patrons               |/api/patrons/                            |Collection of all the patrons in the database|
 |Patron                |/api/patrons/{patron_id}/                |Description of a single patron in the database|
 |LoansByPatron         |/api/patrons/{patron_id}/loans/          |Collection of all the loans by a single patron|

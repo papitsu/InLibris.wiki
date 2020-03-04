@@ -175,7 +175,7 @@ You can get a maximum of 0.75 points after completing this section.
 
 ___
 
-:pencil2: *This table might serve you as a guide*
+### Uniform interface table
 
 |             | **GET**|**POST**|**PATCH**|**PUT**|**DELETE**|
 |:-----------:|:------:|:-----:|:-------:|:------:|:--------:|
@@ -261,10 +261,7 @@ You can get a maximum of 13.75 points in this section:
 ---
 
 
-
-:pencil2: <strong>Include here the link to the hypermedia API documentation </strong>
-
-
+Link to the hypermedia API documentation: https://inlibris.docs.apiary.io/
 
 ## REST conformance
 

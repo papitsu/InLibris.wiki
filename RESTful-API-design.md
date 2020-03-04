@@ -311,12 +311,25 @@ You can get a maximum of 8.0 points in this section:
 
 :pencil2: *Write here your text*
 
+### ROA Principles in InLibris
 
+#### Addressability
+
+Each resource has a unique URI that can be used to access the resource's information. The URI can be copied, pasted and distributed. This makes the API addressable.
+
+#### Uniform interface
+
+The API uses the uniform interface provided by HTTP by using the HTTP methods GET, PUT, POST and DELETE as they are documented.
+
+#### Connectedness
+
+All the resources are connected by a web of links. There are no 
+
+#### Statelessness
+
+The API server does not store anything about the requests the application has made. The API treats every request as new, in total isolation. If the application needs to be stateful, it is all handled in the client. The API server is completely stateless.
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+|All|Panu Mölsä|28 hours|

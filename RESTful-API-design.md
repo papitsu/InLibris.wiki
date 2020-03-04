@@ -181,7 +181,7 @@ ___
 |:-----------:|:------:|:-----:|:-------:|:------:|:--------:|
 |Books        |Gets the info for all books in the db|Add a new book in the database|||| 
 |Book         |Gets the information for a single book|||Edit a book|Delete a book from the database|  
-|HoldsOnBook  |Gets the info for all the holds on a book|Add a hold on a book||||  
+|HoldsOnBook  |Gets the info for all the holds on a book|||||  
 |Loan         |Get the information for a single loan|||Edit a loan (e.g. renew)|Delete a loan from the database|  
 |Patrons      |Gets the info for all the patrons in the db|Add a new patron in the database|||| 
 |Patron       |Gets the information for a single patron|||Edit a patron|Delete a patron from the database|  

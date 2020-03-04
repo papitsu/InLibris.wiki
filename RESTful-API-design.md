@@ -261,7 +261,7 @@ You can get a maximum of 13.75 points in this section:
 ---
 
 
-Link to the hypermedia API documentation: https://inlibris.docs.apiary.io/
+### [InLibris API documentation](https://inlibris.docs.apiary.io/)
 
 ## REST conformance
 

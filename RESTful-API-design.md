@@ -323,7 +323,7 @@ The API uses the uniform interface provided by HTTP by using the HTTP methods GE
 
 #### Connectedness
 
-All the resources are connected by a web of links. There are no 
+All the resources are connected by a series of links as can be seen in the state machine diagram. There are no isolated resources and all the resources contain a logical selection of links to other resources. Every resource can be reached from any resource by following a series of links. The protocol semantics are clearly described in the profiles.
 
 #### Statelessness
 

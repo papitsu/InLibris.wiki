@@ -79,7 +79,7 @@ A list of all implemented resources. Consider that not all resources that you ha
 
 ### Implemented resources and the HTTP methods they support.
 
-|             || **GET**|**POST**|**PATCH**|**PUT**|**DELETE**|
+|        Resource  | URL | **GET**|**POST**|**PATCH**|**PUT**|**DELETE**|
 |:-----------:|:------:|:------:|:-----:|:-------:|:------:|:--------:|
 |BookCollection        | /api/books/	|Gets the info for all books in the db|Add a new book in the database|||| 
 |BookItem         | /api/books/{book_id}/	|Gets the information for a single book|||Edit a book|Delete a book from the database|  

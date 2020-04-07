@@ -81,11 +81,11 @@ A list of all implemented resources. Consider that not all resources that you ha
 
 |             | **GET**|**POST**|**PATCH**|**PUT**|**DELETE**|
 |:-----------:|:------:|:-----:|:-------:|:------:|:--------:|
-|Books        |Gets the info for all books in the db|Add a new book in the database|||| 
-|Book         |Gets the information for a single book|||Edit a book|Delete a book from the database|  
-|Loan         |Get the information for a single loan|||Edit a loan (e.g. renew)|Delete a loan from the database|  
-|Patrons      |Gets the info for all the patrons in the db|Add a new patron in the database|||| 
-|Patron       |Gets the information for a single patron|||Edit a patron|Delete a patron from the database|  
+|BookCollection        |Gets the info for all books in the db|Add a new book in the database|||| 
+|BookItem         |Gets the information for a single book|||Edit a book|Delete a book from the database|  
+|LoanItem         |Get the information for a single loan|||Edit a loan (e.g. renew)|Delete a loan from the database|  
+|PatronCollection      |Gets the info for all the patrons in the db|Add a new patron in the database|||| 
+|PatronItem       |Gets the information for a single patron|||Edit a patron|Delete a patron from the database|  
 |LoansByPatron|Get the information for all the loans by a patron|Add a loan by a patron||||  
 
 

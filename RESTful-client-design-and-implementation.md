@@ -79,20 +79,6 @@ This client is a simple tool for a librarian to manage some everyday tasks. The 
 
 In library terms, this is the beginnings of a library circulation client: it allows the librarian to manage the loans, returns and renewals of the books. In contrast, another client would be used for cataloguing, or adding books and editing their information.
 
-Inspecting the Patron and Book collections and items relies on the GET methods of the resources PatronCollection, BookCollection, PatronItem, BookItem, LoansByPatron and LoanItem. Renewing a loan uses the PUT method of LoanItem and returning a loan uses the DELETE method of LoanItem. Creating a new loan uses the POST method of LoansByPatron.
-
-In total, the client uses the following methods by the following resources:
-
-|        Resource  | URL | **GET**|**POST**|**PATCH**|**PUT**|**DELETE**|
-|:-----------:|:------:|:------:|:-----:|:-------:|:------:|:--------:|
-|BookCollection        | /api/books/	|X||||| 
-|BookItem         | /api/books/{book_id}/	|X|||||  
-|LoanItem         | /api/books/{book_id}/loan/	|X|||X|X|  
-|PatronCollection      | /api/patrons/	|X||||| 
-|PatronItem       | /api/patrons/{patron_id}/	|X|||||  
-|LoansByPatron| /api/patrons/{patron_id}/loans/	 |X|X||||  
-
-
 ---
 
 ### Functional requirements
@@ -130,10 +116,23 @@ You can get a maximum of 2.0 points in this section:
 
 ---
 
+### Use case diagram
+
 <img src="uploads/client_use_case_diagram.png"></img>
 
+Inspecting the Patron and Book collections and items relies on the GET methods of the resources PatronCollection, BookCollection, PatronItem, BookItem, LoansByPatron and LoanItem. Renewing a loan uses the PUT method of LoanItem and returning a loan uses the DELETE method of LoanItem. Creating a new loan uses the POST method of LoansByPatron.
 
-:pencil2: *Write here your text*
+In total, the client uses the following methods by the following resources:
+
+|        Resource  | URL | **GET**|**POST**|**PATCH**|**PUT**|**DELETE**|
+|:-----------:|:------:|:------:|:-----:|:-------:|:------:|:--------:|
+|BookCollection        | /api/books/	|X||||| 
+|BookItem         | /api/books/{book_id}/	|X|||||  
+|LoanItem         | /api/books/{book_id}/loan/	|X|||X|X|  
+|PatronCollection      | /api/patrons/	|X||||| 
+|PatronItem       | /api/patrons/{patron_id}/	|X|||||  
+|LoansByPatron| /api/patrons/{patron_id}/loans/	 |X|X||||  
+
 
 
 

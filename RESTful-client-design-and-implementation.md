@@ -130,6 +130,7 @@ You can get a maximum of 2.0 points in this section:
 
 ---
 
+<img src="uploads/client_use_case_diagram.png"></img>
 
 
 :pencil2: *Write here your text*

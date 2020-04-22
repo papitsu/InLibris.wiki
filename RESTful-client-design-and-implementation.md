@@ -75,6 +75,8 @@ You can get a maximum of 1.0 points in this section:
 
 </details>
 
+---
+
 This client is a simple tool for a librarian to manage some everyday tasks. The librarian can view a list of both Patrons and Books, inspect the info of a patron and see all their loans, inspect the info of a book and the possible details of the loan. The librarian can also renew and return loans with a single click. They can also create new loans.
 
 In library terms, this is the beginnings of a library circulation client: it allows the librarian to manage the loans, returns and renewals of the books. In contrast, another client would be used for cataloguing, or adding books and editing their information.

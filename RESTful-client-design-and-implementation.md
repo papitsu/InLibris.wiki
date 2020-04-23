@@ -177,7 +177,7 @@ You can get a maximum of 1.5 points in this section:
 
 ---
 
-:pencil2: *Add your diagrams here*
+<img src="uploads/client_UI_sketch.png"></img>
 
 ### Screen workflow
 

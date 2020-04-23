@@ -83,6 +83,8 @@ In library terms, this is the beginnings of a library circulation client: it all
 
 It's job is to simply the use of the API for the user. Instead of manually setting all the values to "edit a loan" when the user wants to renew a book, the client finds the book's loantime and automatically sets all the values correctly so that the renewal process in just a single click for the user. Of course, deleting and creating loans is slightly simpler.
 
+The RESTful API is used as an interface between the client and the library database. It generalises the SQL commands and verifies the inputs so that the client doesn't have to worry about those.
+
 ---
 
 ### Functional requirements
@@ -124,7 +126,7 @@ You can get a maximum of 2.0 points in this section:
 
 <img src="uploads/client_use_case_diagram.png"></img>
 
-Inspecting the Patron and Book collections and items relies on the GET methods of the resources PatronCollection, BookCollection, PatronItem, BookItem, LoansByPatron and LoanItem. Renewing a loan uses the PUT method of LoanItem and returning a loan uses the DELETE method of LoanItem. Creating a new loan uses the POST method of LoansByPatron.
+Viewing the Patron and Book collections and items relies on the GET methods of the resources PatronCollection, BookCollection, PatronItem, BookItem, LoansByPatron and LoanItem. Renewing a loan uses the PUT method of LoanItem and returning a loan uses the DELETE method of LoanItem. Creating a new loan uses the POST method of LoansByPatron.
 
 In total, the client uses the following methods by the following resources:
 

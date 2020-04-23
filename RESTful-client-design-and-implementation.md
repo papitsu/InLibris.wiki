@@ -130,7 +130,7 @@ Viewing the Patron and Book collections and items relies on the GET methods of t
 
 In total, the client uses the following methods by the following resources:
 
-|        Resource  || **GET**|**POST**|**PATCH**|**PUT**|**DELETE**|
+|        Resource  | **GET**|**POST**|**PATCH**|**PUT**|**DELETE**|
 |:-----------:|:------:|:-----:|:-------:|:------:|:--------:|
 |BookCollection        |X||||| 
 |BookItem              |X|||||  

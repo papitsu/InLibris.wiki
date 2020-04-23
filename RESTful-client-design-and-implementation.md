@@ -221,7 +221,9 @@ Draw the screen workflow of your client (which are the possible screens that you
 <img src="uploads/client_UI_flow.png"></img>
 
 Green: UI screens
-Red: Condition
+
+Red: Conditions
+
 Blue: Possible actions
 
 ## Client implementation

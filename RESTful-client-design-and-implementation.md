@@ -177,6 +177,8 @@ You can get a maximum of 1.5 points in this section:
 
 ---
 
+### Client layout
+
 <img src="uploads/client_UI_sketch.png"></img>
 
 ### Screen workflow
@@ -214,7 +216,13 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 ---
 
-:pencil2: *Add your diagrams here*
+### UI flow diagram
+
+<img src="uploads/client_UI_flow.png"></img>
+
+Green: UI screens
+Red: Condition
+Blue: Possible actions
 
 ## Client implementation
 

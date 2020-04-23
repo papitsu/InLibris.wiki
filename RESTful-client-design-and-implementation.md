@@ -81,7 +81,7 @@ This client is a simple tool for a librarian to manage some everyday tasks. The 
 
 In library terms, this is the beginnings of a library circulation client: it allows the librarian to manage the loans, returns and renewals of the books. In contrast, another client would be used for cataloguing, or adding books and editing their information.
 
-It's job is to simply the use of the API for the user. Instead of manually setting all the values to "edit a loan" when the user wants to renew a book, the client finds the book's loantime and automatically sets all the values correctly so that the renewal process in just a single click for the user. Of course, deleting and creating loans is slightly easier.
+It's job is to simply the use of the API for the user. Instead of manually setting all the values to "edit a loan" when the user wants to renew a book, the client finds the book's loantime and automatically sets all the values correctly so that the renewal process in just a single click for the user. Of course, deleting and creating loans is slightly simpler.
 
 ---
 

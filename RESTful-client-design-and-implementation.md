@@ -300,7 +300,11 @@ Blue: Possible actions
 
 ---
 
-:pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
+<img src="uploads/UI_final_0.png"></img>
+<img src="uploads/UI_final_1.png"></img>
+<img src="uploads/UI_final_2.png"></img>
+<img src="uploads/UI_final_3.png"></img>
+<img src="uploads/UI_final_4.png"></img>
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|

@@ -75,9 +75,11 @@ Explain how you would improve your RESTful API and your client application. Try 
 ---
 
 
+Well, at the moment the API is not exactly usable in real life. It handles personal information but is not protected at all. At least authorization is needed to make it usable. Future work would also include implementing rest of the resources (hold).
 
-:pencil2: *Write here your text*
+On the client side, a lot of polishing is obviously needed. Searching for a patron and searching for a book, sorting the collections by name or barcode or title or due date etc.
 
+To make the whole system usable in real life, a patron-side application with login is needed. There, the user would be able to edit their own information and renew loans and create holds.
 
 
 ## Lessons learnt
@@ -113,10 +115,9 @@ Discuss in this section the things that you would have done differently if you s
 
 ---
 
+The biggest thing I would have done differently would have been choosing a totally different API idea. Something that would be usable in real life for me, not just a toy example. Unfortunately creativity is not always so easy.
 
-
-:pencil2: *Write here your text*
-
+Regarding this specific API and client, I don't think there is much that I would do differently. The scope narrowed itself nicely during the process and I think as a toy example it is quite alright. If anything, I would have liked to manage my time this spring a little bit better so I could have had more time to polish the API and client more. Or, actually, create the client using some other framework (React would have been cool) or at least refactor the client code to look nicer. Now it is just a huge pile of random functions in a single *.js file that looks like crap and is quite annoying to navigate even for such a small application.
 
 
 ## Comments about the project
@@ -152,11 +153,13 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
+My biggest problem was time management, obviously. Because of my personal schedule and "wish to learn to do everything myself" I decided to go solo, which proved to be really quite exhausting. Having a couple of people to take some of the load would have been nice, but I still feel like this way I have learnt the most. Because of doing everything solo, I feel like my API and client are not as sophisticated as I would have wanted.
 
+The most annoying part of the project was the API design and especially writing the Apiary documentation. That was such a pain to do. Not only the amount of writing that needed to be done but the quite dreadful UI of Apiary. Having no possibility to minimize blocks of code and having to only trust on scrolling and searching to navigate the code was truly annoying. My documentation code was only 2500 lines long, but I can imagine the pain of having to do it for a bigger project.
 
-:pencil2: *Write here your text*
+The most difficult part was probably getting the project structure to work during the API implementation. As basically all the examples in the material were done using a single-file structure, understanding the project structure took some time and especially getting it to work properly was quite a feat for myself. I'm still not 100% sure how all the files communicate with each other, but at least it works.
 
-
+Oh, easiest parts? I don't know. Probably writing these answers. I think the project was difficult enough throughout to keep everything interesting.
 
 ## Comments about the course
 

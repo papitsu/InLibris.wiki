@@ -155,7 +155,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 My biggest problem was time management, obviously. Because of my personal schedule and "wish to learn to do everything myself" I decided to go solo, which proved to be really quite exhausting. Having a couple of people to take some of the load would have been nice, but I still feel like this way I have learnt the most. Because of doing everything solo, I feel like my API and client are not as sophisticated as I would have wanted.
 
-The most annoying part of the project was the API design and especially writing the Apiary documentation. That was such a pain to do. Not only the amount of writing that needed to be done but the quite dreadful UI of Apiary. Having no possibility to minimize blocks of code and having to only trust on scrolling and searching to navigate the code was truly annoying. My documentation code was only 2500 lines long, but I can imagine the pain of having to do it for a bigger project.
+The most annoying part of the project was the API design and especially writing the Apiary documentation. That was such a pain to do. Not only the amount of writing that needed to be done but the quite dreadful UI of Apiary. My documentation code was only 2500 lines long, but I can imagine the pain of having to do it for a bigger project.
 
 The most difficult part was probably getting the project structure to work during the API implementation. As basically all the examples in the material were done using a single-file structure, understanding the project structure took some time and especially getting it to work properly was quite a feat for myself. I'm still not 100% sure how all the files communicate with each other, but at least it works.
 
@@ -197,12 +197,12 @@ Make sincere comments about the course. How this course could be improved? What 
 
 :pencil2: *Write here your text*
 
+This is difficult. I really liked the course. It was a lot of work but I feel like I learned a lot. I think next time I'm writing an API, I will try Django, but I feel like everything I learned here was useful towards understanding the concepts of RestFUL API development and web development and will help me in the future, be it personal projects or finding employment.
+
+I think writing documentation with Apiary is bad. Just completely awful. While I understand the worth of documentation-first approach instead of generating the documentation from the code, I'm sure there is a better optiong for actually writing the documentation. And I probably should have tried searching for one myself, but I just blindly used whatever tools were recommended in the course material.
+
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|All|Panu|1h| 

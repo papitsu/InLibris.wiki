@@ -305,8 +305,4 @@ Blue: Possible actions
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|All|Panu|12h| 
